@@ -4723,6 +4723,7 @@ libkmailconfirmbeforedeleting.so.6 kdepim-addons25.12-25.12.3_1
 libKUnifiedPush.so.1 kunifiedpush25.12-25.12.3_1
 libKSaneCore6.so.1 ksanecore6-25.12-25.12.3_1
 libKSaneWidgets6.so.6 libksane6-25.12-25.12.3_1
+libkpmcore.so.13 kpmcore25.12-25.12.3_1
 # KDE Akonadi (Gear) 25.12 LTS
 libKPim6GAPIBlogger.so.6 libkgapi25.12-25.12.3_1
 libKPim6GAPICalendar.so.6 libkgapi25.12-25.12.3_1
