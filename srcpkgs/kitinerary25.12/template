@@ -1,7 +1,7 @@
 # Template file for 'kitinerary25.12'
 # group=kde-gear
 pkgname=kitinerary25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -20,7 +20,7 @@ license="LGPL-2.1-or-later"
 homepage="https://kontact.kde.org"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kitinerary"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=dd8374be2e4c488902f6c0b4b9fd12ad7f808de23b7df4561ef30b3f79b44d13
+checksum=be670d3dea8715103b406bff48551b2d66daa59bc952aa663c3c3b99f0bdac78
 conflicts="kitinerary"
 
 do_check() {

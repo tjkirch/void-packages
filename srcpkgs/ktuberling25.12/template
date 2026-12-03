@@ -1,7 +1,7 @@
 # Template file for 'ktuberling25.12'
 # group=kde-gear
 pkgname=ktuberling25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -16,5 +16,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-3.0-or-later"
 homepage="https://kde.org/applications/games/org.kde.ktuberling"
 distfiles="${KDE_SITE}/release-service/${version}/src/ktuberling-${version}.tar.xz"
-checksum=0d2962a37c51b7317c9c5cf2b49c7977c3ddfc7e598556ebcd17e06c44587c53
+checksum=ac0912cabda0465d912cbaa291533b6620e80c3e434aa7373451470f61842eda
 conflicts="ktuberling"

@@ -1,7 +1,7 @@
 # Template file for 'skanlite25.12'
 # group=kde-gear
 pkgname=skanlite25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DBUILD_WITH_QT6=ON
@@ -20,5 +20,5 @@ license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/skanlite"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#skanlite"
 distfiles="${KDE_SITE}/release-service/${version}/src/skanlite-${version}.tar.xz"
-checksum=e30dfc3601545291fc3d813ceaafcee91d0b850dcb54688be49a0f431779501f
+checksum=3a7cb255fe816a8e53b3f45eabe89770fe0396e358e2e66783c28f7ca0f5236a
 conflicts="skanlite"

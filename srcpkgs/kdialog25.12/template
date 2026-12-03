@@ -1,7 +1,7 @@
 # Template file for 'kdialog25.12'
 # group=kde-gear
 pkgname=kdialog25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -23,5 +23,5 @@ license="GPL-2.0-or-later"
 homepage="https://invent.kde.org/utilities/kdialog"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kdialog"
 distfiles="${KDE_SITE}/release-service/${version}/src/kdialog-${version}.tar.xz"
-checksum=fee5a3d52394916a7adca76eaea471cdd5137b0d27b2ef2936cf100981105ea1
+checksum=f8d1101f302b396b6d198df9956945427bc5c46dcb31b26a8e1294f409ad10b1
 conflicts="kdialog"

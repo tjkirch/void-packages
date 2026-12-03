@@ -1,7 +1,7 @@
 # Template file for 'juk25.12'
 # group=kde-gear
 pkgname=juk25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -20,5 +20,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://juk.kde.org/"
 distfiles="${KDE_SITE}/release-service/${version}/src/juk-${version}.tar.xz"
-checksum=75a10c8707f83fd76e08c9608723b5181d9f828d7d50e21763d1fd25623fdd04
+checksum=45f926d7a73fc70a63d3a640fcd07f3bf7595bcfa50171c078fb59a51bb62d4a
 conflicts="juk"

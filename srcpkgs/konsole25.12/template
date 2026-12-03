@@ -1,7 +1,7 @@
 # Template file for 'konsole25.12'
 # group=kde-gear
 pkgname=konsole25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="
@@ -22,7 +22,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.0-or-later, GFDL-1.2-or-later"
 homepage="https://kde.org/applications/en/system/org.kde.konsole"
 distfiles="${KDE_SITE}/release-service/${version}/src/konsole-${version}.tar.xz"
-checksum=c3e13be55cbe553ebd6ba5f04f9194c79a4ba15d1ed8f3d151ac7afae016f232
+checksum=56f99649a33ace281c7ad8267e41ba1a6f4bff73c2e5072154a096ee1ce2f99d
 conflicts="konsole"
 replaces="konsole5>=0"
 

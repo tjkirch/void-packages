@@ -1,7 +1,7 @@
 # Template file for 'kpimtextedit25.12'
 # group=kde-gear
 pkgname=kpimtextedit25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -18,7 +18,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://invent.kde.org/pim/kpimtextedit"
 distfiles="${KDE_SITE}/release-service/${version}/src/kpimtextedit-${version}.tar.xz"
-checksum=100f5dd703adea988f63f2975034a0eff3d4e7d55d088009b02031dc0e47b9c5
+checksum=1cf8d806151f2251029daad530923c3234c5f0b9bb1ef0fb535eef16e6e1ee4b
 conflicts="kpimtextedit"
 
 do_check() {

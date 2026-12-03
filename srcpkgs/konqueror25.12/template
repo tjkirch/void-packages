@@ -1,7 +1,7 @@
 # Template file for 'konqueror25.12'
 # group=kde-gear
 pkgname=konqueror25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_WITH_QT6=ON -DBUILD_TESTING=OFF
@@ -22,7 +22,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://kde.org/applications/internet/org.kde.konqueror"
 distfiles="${KDE_SITE}/release-service/${version}/src/konqueror-${version}.tar.xz"
-checksum=8f383beada857b522a59b9259ae1f1f83554c5d25d3c39a39fb6f172ec0f889d
+checksum=2588a9239cc9a64cd1f8b6c45c8ae47e194c85ab972b785ffa31898f9e418193
 conflicts="konqueror"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

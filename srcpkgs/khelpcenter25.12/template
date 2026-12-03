@@ -1,7 +1,7 @@
 # Template file for 'khelpcenter25.12'
 # group=kde-gear
 pkgname=khelpcenter25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF"
@@ -18,7 +18,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/system/org.kde.Help"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=53f4fd37ced3e882b197600439df43105cd18197124fcfb01e47d1b8ce68b1c1
+checksum=b4d484d06cc416b01ffe81ec0d5e48fed94c3308caffa097308f8a54dee5bf96
 conflicts="khelpcenter"
 
 if [ "$CROSS_BUILD" ]; then

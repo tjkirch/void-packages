@@ -1,7 +1,7 @@
 # Template file for 'kpkpass25.12'
 # group=kde-gear
 pkgname=kpkpass25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -18,7 +18,7 @@ license="LGPL-2.1-or-later"
 homepage="https://kontact.kde.org"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kpkpass"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=f916bdc37c11740cc527ee76a1326d3457ed9bf153d609cdb5ea7bb581885df9
+checksum=cf69c41ec3dedc019b528a2702dcde3eb41a732d34024031c30c1af0b988574e
 conflicts="kpkpass"
 
 kpkpass25.12-devel_package() {

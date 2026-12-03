@@ -1,7 +1,7 @@
 # Template file for 'keditbookmarks25.12'
 # group=kde-gear
 pkgname=keditbookmarks25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -21,5 +21,5 @@ license="GPL-2.0-or-later, GFDL-1.2-only"
 homepage="https://www.kde.org/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#keditbookmarks"
 distfiles="${KDE_SITE}/release-service/${version}/src/keditbookmarks-${version}.tar.xz"
-checksum=1b96aefbcb1a9fd75304938af28215688afc43d806eec7d453de078721dd1c2e
+checksum=a702b8b52fb93f7bf2bc82529d872711435fa9bac1712c29b858fa525194369c
 conflicts="keditbookmarks"

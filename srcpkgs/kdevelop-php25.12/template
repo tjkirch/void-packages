@@ -1,7 +1,7 @@
 # Template file for 'kdevelop-php25.12'
 # group=kde-gear
 pkgname=kdevelop-php25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF"
@@ -16,5 +16,5 @@ license="GPL-2.0-or-later, LGPL-2.0-or-later"
 homepage="https://www.kdevelop.org/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kdev-php"
 distfiles="${KDE_SITE}/release-service/${version}/src/kdev-php-${version}.tar.xz"
-checksum=b011e0e5a92d4853c57b97dd6b8cb9407bcdd1bc54a9e34e219d14ce2725b56d
+checksum=1c2c2f9165c1cdd79a87a188e4b77ac9a3788a872d0f9778603a4556ccf41bd1
 conflicts="kdevelop-php"

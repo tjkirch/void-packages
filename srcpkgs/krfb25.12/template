@@ -1,7 +1,7 @@
 # Template file for 'krfb25.12'
 # group=kde-gear
 pkgname=krfb25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="
@@ -20,5 +20,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, GFDL-1.2-only, LGPL-2.1-or-later"
 homepage="https://kde.org/applications/en/system/org.kde.krfb"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=3dd46a3a0e6da3008a11407333453b5e7763057e739025d3525106301ed38c4a
+checksum=efc65d8f8a9b6e018819e8d23ae2c4df6d5e809d9fca29102acf0c04c4d0d3f0
 conflicts="krfb"

@@ -1,7 +1,7 @@
 # Template file for 'akonadi-calendar25.12'
 # group=kde-gear
 pkgname=akonadi-calendar25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -22,7 +22,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/akonadi-calendar-${version}.tar.xz"
-checksum=ac606d2210ba581167b0f17bc81dc60ed4c0de66daf9adcd55fce25c73c60014
+checksum=e64399661aa8ad84bd95192250f55ad2d6a7b32e32acc6d780b33244a57f08b8
 conflicts="akonadi-calendar"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

@@ -1,7 +1,7 @@
 # Template file for 'kf6-kaccounts-integration25.12'
 # group=kde-gear
 pkgname=kf6-kaccounts-integration25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="
@@ -20,7 +20,7 @@ license="GPL-2.0-or-later"
 homepage="https://invent.kde.org/network/kaccounts-integration"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kaccounts-integration"
 distfiles="${KDE_SITE}/release-service/${version}/src/kaccounts-integration-${version}.tar.xz"
-checksum=71c20ae5ca1459f732cc3c92248885b2d1d84e251f2d1b0f462b00adda8fc3b6
+checksum=17430f69880b87a8b0ab4326001b38ecc960db9019f9d79d4cb3507d62d591ac
 conflicts="kf6-kaccounts-integration"
 
 # depends on webengine

@@ -1,7 +1,7 @@
 # Template file for 'kleopatra25.12'
 # group=kde-gear
 pkgname=kleopatra25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,7 +19,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later, GFDL-1.2-or-later"
 homepage="https://www.kde.org/applications/utilities/kleopatra/"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=2d5f02713e07594a8e8c693331776d957e91413ce48ac85c240be91fd670d9ab
+checksum=e6eeb96d2f8689e3e50a460324637b0e266f50f0f738c960b3dee1fd5e923c3f
 conflicts="kleopatra"
 make_check=no # no test found
 

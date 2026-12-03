@@ -1,7 +1,7 @@
 # Template file for 'okular25.12'
 # group=kde-gear
 pkgname=okular25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -25,7 +25,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-only"
 homepage="https://kde.org/applications/en/graphics/org.kde.okular"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=9d509a702aa00c82c075e5a60ed224fcf884bbcd983e5e988d2520ff2fb86276
+checksum=6988b04cd924712642ae55605d76d6da2b1c9b84a32f12f3d654c79976d04808
 conflicts="okular"
 
 do_check() {

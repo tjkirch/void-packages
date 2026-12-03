@@ -1,7 +1,7 @@
 # Template file for 'zanshin25.12'
 # group=kde-gear
 pkgname=zanshin25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,7 +19,7 @@ license="GPL-3.0-or-later"
 homepage="https://apps.kde.org/zanshin"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#zanshin"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=4df387da010b1875f73052849634df03bed453b62d0a01e8131d37ba5865cbd2
+checksum=4c270fb17bf905fd3341b2519376f37707ca85a4e96d75897b1a2aff7a93fa69
 conflicts="zanshin"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

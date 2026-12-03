@@ -1,7 +1,7 @@
 # Template file for 'isoimagewriter25.12'
 # group=kde-gear
 pkgname=isoimagewriter25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DQT_MAJOR_VERSION=6"
@@ -15,6 +15,6 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-3.0-or-later"
 homepage="https://apps.kde.org/isoimagewriter"
 distfiles="${KDE_SITE}/release-service/${version}/src/isoimagewriter-${version}.tar.xz"
-checksum=c53935393cc080665ce5e8bd79d3ce2eece4abad9efd2eafa21ae7ac4399e909
+checksum=190312dafbbf2faf1e15a0e913e8cbbbeedd405b4ccba8c064c269a7f9c313b3
 conflicts="isoimagewriter"
 python_version=3

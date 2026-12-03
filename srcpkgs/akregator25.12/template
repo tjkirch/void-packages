@@ -1,7 +1,7 @@
 # Template file for 'akregator25.12'
 # group=kde-gear
 pkgname=akregator25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -17,7 +17,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, GFDL-1.2-only"
 homepage="https://www.kde.org/applications/internet/akregator"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=b15411e8a67c8934ceb30c1b00399424d4a4273698f8560aef4e761921c139e3
+checksum=1b15e6d3b961e0d326f74801ac910715a8faf1d96debfbed4bb0604356332d09
 conflicts="akregator"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

@@ -1,7 +1,7 @@
 # Template file for 'ktorrent25.12'
 # group=kde-gear
 pkgname=ktorrent25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DWITH_SYSTEM_GEOIP=ON -DBUILD_TESTING=OFF
@@ -24,7 +24,7 @@ license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/ktorrent"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#ktorrent"
 distfiles="${KDE_SITE}/release-service/${version}/src/ktorrent-${version}.tar.xz"
-checksum=d7aeef6fd792ecffc0a836c2978cfb8754223d725db1a12397dfcc9787be98d2
+checksum=772c0ffdfef82b6223e1beeb22b3232548f6072b1416dcc3e6f693fcb5017763
 conflicts="ktorrent"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" = "64$XBPS_TARGET_WORDSIZE" ]; then

@@ -1,7 +1,7 @@
 # Template file for 'tokodon25.12'
 # group=kde-gear
 pkgname=tokodon25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -21,5 +21,5 @@ license="GPL-2.0-or-later, LGPL-2.0-or-later"
 homepage="https://apps.kde.org/tokodon"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#tokodon"
 distfiles="${KDE_SITE}/release-service/${version}/src/tokodon-${version}.tar.xz"
-checksum=f5197e65c8d7969f93deca601ac3d84493de22d3d2440bd50c5193af22defb28
+checksum=fc95545a66146a2e419d3eb4bb3956a43bf53fcaa659cc2b2bb90b182101d562
 conflicts="tokodon"

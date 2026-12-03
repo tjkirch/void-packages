@@ -1,7 +1,7 @@
 # Template file for 'klickety25.12'
 # group=kde-gear
 pkgname=klickety25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -18,5 +18,5 @@ license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/klickety"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#klickety"
 distfiles="${KDE_SITE}/release-service/${version}/src/klickety-${version}.tar.xz"
-checksum=c9f59671ef1f026f9780699e4e1572ee038494caebbf73cab05ee0bf15736faa
+checksum=436c1798ac07b79074d37b968b896e7361ce57c7e9011c94101be06207d5fcd1
 conflicts="klickety"

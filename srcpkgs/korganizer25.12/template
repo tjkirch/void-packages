@@ -1,7 +1,7 @@
 # Template file for 'korganizer25.12'
 # group=kde-gear
 pkgname=korganizer25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -17,7 +17,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/office/org.kde.korganizer"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=9bb837f1a1f9aedbf35f3254a526cc6f5c7591b4c27e649817db6b563ad698c3
+checksum=ff2a4dbc8896cd9a2e8c1fb5e0a3557d5d09ec46466646271d1aab59e1a28d56
 conflicts="korganizer"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

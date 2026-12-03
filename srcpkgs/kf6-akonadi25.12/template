@@ -1,7 +1,7 @@
 # Template file for 'kf6-akonadi25.12'
 # group=kde-gear
 pkgname=kf6-akonadi25.12
-version=25.12.3
+version=25.12.4
 revision=1
 _llvmver=21
 build_style=cmake
@@ -27,7 +27,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM/Akonadi"
 distfiles="${KDE_SITE}/release-service/${version}/src/akonadi-${version}.tar.xz"
-checksum=6884ca6219547f00f4d6a6dc6b787d095c0a925fa31cc8e7bad154991a70062a
+checksum=215f3b82f38898aee9ce7c3432c89e9b99f702e5745b6cff8a462fba8a0e2d17
 conflicts="kf6-akonadi"
 replaces="akonadi5>=0"
 

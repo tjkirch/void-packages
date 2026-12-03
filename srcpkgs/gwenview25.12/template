@@ -1,7 +1,7 @@
 # Template file for 'gwenview25.12'
 # group=kde-gear
 pkgname=gwenview25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -22,5 +22,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://www.kde.org/applications/graphics/gwenview"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=06ea32a51d8e9efebc4a4e63eb3ef8b23b68a5af5ab38045a7e2837a4fd193b4
+checksum=bbe24c0eae0e99cbd0fde9ed87d916d4b10c9f2b741db3263f2125aabaec888e
 conflicts="gwenview"

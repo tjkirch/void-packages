@@ -1,7 +1,7 @@
 # Template file for 'kidentitymanagement25.12'
 # group=kde-gear
 pkgname=kidentitymanagement25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -18,7 +18,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://invent.kde.org/pim/kidentitymanagement"
 distfiles="${KDE_SITE}/release-service/${version}/src/kidentitymanagement-${version}.tar.xz"
-checksum=18b24c23bd6fdb5e617b0cd7c7b2ce1da6ffb566e309c796176691c633d49e87
+checksum=50fcd061449c9e5b098fa694ef1e25883a29f54637c7613a468f5715e61df9b1
 conflicts="kidentitymanagement"
 
 kidentitymanagement25.12-devel_package() {

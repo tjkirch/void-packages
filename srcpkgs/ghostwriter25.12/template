@@ -1,7 +1,7 @@
 # Template file for 'ghostwriter25.12'
 # group=kde-gear
 pkgname=ghostwriter25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 hostmakedepends="pkg-config extra-cmake-modules6.24 qt6-base qt6-tools
@@ -16,7 +16,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-3.0-or-later"
 homepage="http://kde.github.io/ghostwriter"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=b70127c420e1d8f72379cee4c70c809104b581f63c9da7c83ff344497934d796
+checksum=00bcda05654607bcca753df9d14d38036de6acb54a3831a79c6668c5a92e9bb5
 conflicts="ghostwriter"
 
 if [ "$XBPS_TARGET_WORDSIZE" = "32" ]; then

@@ -1,7 +1,7 @@
 # Template file for 'umbrello25.12'
 # group=kde-gear
 pkgname=umbrello25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_WITH_QT6=ON $(vopt_bool php BUILD_PHP_SUPPORT)"
@@ -29,7 +29,7 @@ license="GPL-2.0-or-later, LGPL-2.0-or-later, GFDL-1.2-or-later"
 homepage="https://apps.kde.org/umbrello/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#umbrello"
 distfiles="${KDE_SITE}/release-service/${version}/src/umbrello-${version}.tar.xz"
-checksum=45714539df740badcbbd7cba63a8436786ff85ef071af8e5d04f4971e7d62dcb
+checksum=02acf19bfb15eea3150f294ab947384b1d633fefb61feba48756ad4a9c94001f
 conflicts="umbrello"
 python_version=3
 

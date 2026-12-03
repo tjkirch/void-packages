@@ -1,7 +1,7 @@
 # Template file for 'neochat25.12'
 # group=kde-gear
 pkgname=neochat25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -25,7 +25,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-3.0-only, GPL-3.0-or-later, GPL-2.0-or-later, BSD-2-Clause"
 homepage="https://apps.kde.org/en/neochat"
 distfiles="${KDE_SITE}/release-service/${version}/src/neochat-${version}.tar.xz"
-checksum=58f7a58d577466277ed96be7ca10481c52645241400afafd49ba8dc46120a6d9
+checksum=b2ea28a4da7b4e6278f15e1d4c818a0d56082147a6d9769756c2075c10eac024
 conflicts="neochat"
 
 build_options="webview"

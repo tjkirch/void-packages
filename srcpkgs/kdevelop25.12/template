@@ -1,7 +1,7 @@
 # Template file for 'kdevelop25.12'
 # group=kde-gear
 pkgname=kdevelop25.12
-version=25.12.3
+version=25.12.4
 revision=1
 _llvmver=21
 build_style=cmake
@@ -59,7 +59,7 @@ license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://www.kdevelop.org/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kdevelop"
 distfiles="${KDE_SITE}/release-service/${version}/src/kdevelop-${version}.tar.xz"
-checksum=b6e8f6a02b3ab843b2212eda13aadee3f5d7039dc0b90c2070fec56e337dfcd5
+checksum=d208b2cf0c0debaa8b5b285b156d5ed8072b4927b449f0e3a7321ba7010da379
 conflicts="kdevelop"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

@@ -1,7 +1,7 @@
 # Template file for 'kapman25.12'
 # group=kde-gear
 pkgname=kapman25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -20,5 +20,5 @@ license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/games/org.kde.kapman"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kapman"
 distfiles="${KDE_SITE}/release-service/${version}/src/kapman-${version}.tar.xz"
-checksum=7059b1341d4ff142388ed502f903256262722c2fbe4f73c1b288e4d713c8d261
+checksum=0f12714b82af0a2cc5111353c6ff0d0596f9d1e6087594c38e7c36a5ca2f6274
 conflicts="kapman"

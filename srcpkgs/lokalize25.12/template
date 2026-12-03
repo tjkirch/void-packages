@@ -1,7 +1,7 @@
 # Template file for 'lokalize25.12'
 # group=kde-gear
 pkgname=lokalize25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 hostmakedepends="extra-cmake-modules6.24 gettext pkg-config qt6-tools qt6-base
@@ -26,6 +26,6 @@ license="LGPL-2.0-or-later"
 homepage="https://apps.kde.org/lokalize"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#lokalize"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=f62c5c1116d0fa8c7c3d24b1b642060bc3a0fddc6aa65218f375303de4191e8e
+checksum=59099887b732d6d988b1177358c51ad30b3b8b1f29e4c7320d33ec68f952e79e
 conflicts="lokalize"
 python_version=3

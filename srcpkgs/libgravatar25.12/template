@@ -1,7 +1,7 @@
 # Template file for 'libgravatar25.12'
 # group=kde-gear
 pkgname=libgravatar25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -16,7 +16,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/libgravatar-${version}.tar.xz"
-checksum=3a7388ad15f0da3556e36be0b9ae604b3e5b1a6bb1424220122767bc0d3c88a6
+checksum=8bd832fb6e2ba5730cd5f0bda11349ecc9466c5bd2d58b8d8a4817ac1e93aae7
 conflicts="libgravatar"
 
 libgravatar25.12-devel_package() {

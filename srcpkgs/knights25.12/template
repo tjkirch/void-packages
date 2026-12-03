@@ -1,7 +1,7 @@
 # Template file for 'knights25.12'
 # group=kde-gear
 pkgname=knights25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://kde.org/applications/en/games/org.kde.knights"
 distfiles="${KDE_SITE}/release-service/${version}/src/knights-${version}.tar.xz"
-checksum=a4ce42235f47bd5a90c87c9fb51c43de40bd325c7ba046634a36499bbd16dff3
+checksum=a3768de351e6b5d1e3004d9ed1eea647fb491cd35a3246945d711ddb4745e6e6
 conflicts="knights"

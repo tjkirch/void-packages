@@ -1,7 +1,7 @@
 # Template file for 'kbounce25.12'
 # group=kde-gear
 pkgname=kbounce25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/kbounce/"
 distfiles="${KDE_SITE}/release-service/${version}/src/kbounce-${version}.tar.xz"
-checksum=6d4c9eabc8cc39c3402076dfd0c5a6566a130a81824db106a44da433ee6cae08
+checksum=20d2c710100ea9bc45c1a6f04cf3076539d269d4f413835a811132b68657712e
 conflicts="kbounce"

@@ -1,7 +1,7 @@
 # Template file for 'kgpg25.12'
 # group=kde-gear
 pkgname=kgpg25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -23,7 +23,7 @@ license="GPL-2.0-only"
 homepage="https://kde.org/applications/en/utilities/org.kde.kgpg"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kgpg"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=ba8a4056a1138b777178ef30510793b20a8dc2f60eadee0aac30989238928f8a
+checksum=7533e4ac4492af762d5a494eab38b84fd4c24060df16d23d1536253714489b08
 conflicts="kgpg"
 
 do_check() {

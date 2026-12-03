@@ -1,7 +1,7 @@
 # Template file for 'kcharselect25.12'
 # group=kde-gear
 pkgname=kcharselect25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -17,5 +17,5 @@ license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/utilities/org.kde.kcharselect"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kcharselect"
 distfiles="${KDE_SITE}/release-service/${version}/src/kcharselect-${version}.tar.xz"
-checksum=90df5543516dc72d83edff79f9bdca9763061d0dc3b0bd3eb7295ca912fcecde
+checksum=bb4d586f019e44c37817953677f49734138d7c42b559f264c0a2e39ca2db12c6
 conflicts="kcharselect"

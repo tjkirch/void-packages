@@ -1,7 +1,7 @@
 # Template file for 'kmbox25.12'
 # group=kde-gear
 pkgname=kmbox25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -16,7 +16,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/kmbox-${version}.tar.xz"
-checksum=088e88b85686374da855215351e0e5248464921c8b546531d91b8dcef952ff93
+checksum=6c762d2005d13c3b213ca5277aaf5e15dfe7141fa88529b1d82baea1e2777780
 conflicts="kmbox"
 
 kmbox25.12-devel_package() {

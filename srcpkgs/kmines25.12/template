@@ -1,7 +1,7 @@
 # Template file for 'kmines25.12'
 # group=kde-gear
 pkgname=kmines25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/games/org.kde.kmines"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kmines"
 distfiles="${KDE_SITE}/release-service/${version}/src/kmines-${version}.tar.xz"
-checksum=4bb6fe8eb7a5f5d4aa5d5604258dc907aba491ca9c67066771a55190ec1d751a
+checksum=541945322e985a96c17f8d0d80e856baa6e0c3510caa0787e799ee132534f245
 conflicts="kmines"

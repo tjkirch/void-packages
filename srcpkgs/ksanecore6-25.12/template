@@ -1,7 +1,7 @@
 # Template file for 'ksanecore6-25.12'
 # group=kde-gear
 pkgname=ksanecore6-25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DQT_MAJOR_VERSION=6
@@ -14,7 +14,7 @@ license="LGPL-2.1-or-later"
 homepage="https://kde.org/applications/graphics"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#ksanecore"
 distfiles="${KDE_SITE}/release-service/${version}/src/ksanecore-${version}.tar.xz"
-checksum=60476b5e7ad764142cf69af1f827e9f7af8883eae3cbd3faa6d1a42d635ee282
+checksum=e1a8f9afafaa34cf69fa4e3eb072ee5eb405a6b33da730a83341b610235c5036
 conflicts="ksanecore6"
 
 ksanecore6-25.12-devel_package() {

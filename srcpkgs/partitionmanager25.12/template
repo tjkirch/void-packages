@@ -1,7 +1,7 @@
 # Template file for 'partitionmanager25.12'
 # group=kde-gear
 pkgname=partitionmanager25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -18,5 +18,5 @@ license="GPL-3.0-or-later"
 homepage="https://apps.kde.org/partitionmanager"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#partitionmanager"
 distfiles="${KDE_SITE}/release-service/${version}/src/partitionmanager-${version}.tar.xz"
-checksum=7c0fcad429e3e95fcf5c91d043737090e2701cf5d0fe195deec9a8087b4d5e99
+checksum=44654c599706757fc054cb3e6602c796821aa21308fd6bc1f19a49b7b50cf382
 conflicts="partitionmanager"

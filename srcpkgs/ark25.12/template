@@ -1,7 +1,7 @@
 # Template file for 'ark25.12'
 # group=kde-gear
 pkgname=ark25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -15,7 +15,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/utilities/org.kde.ark"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=81f27ef08e216f3cedce10a2b2e2c74ba27735219d8f149c9d1399f7565e028b
+checksum=76b02bfa0bc201f2257b342eaf4fb86ffd7f7092e388ebb3578eca382cecaa0b
 conflicts="ark"
 
 do_check() {

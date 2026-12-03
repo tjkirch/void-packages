@@ -1,7 +1,7 @@
 # Template file for 'kcalc25.12'
 # group=kde-gear
 pkgname=kcalc25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -20,5 +20,5 @@ license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/utilities/org.kde.kcalc"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kcalc"
 distfiles="${KDE_SITE}/release-service/${version}/src/kcalc-${version}.tar.xz"
-checksum=c2382c232e06744b2b82ab96797f59d30fd4fe239b2aa0c07fbe7424cf10aafa
+checksum=91a2da1d56084b3a6d93359474543cd82be28c1b884a029c74d43f5e59fa74e3
 conflicts="kcalc"

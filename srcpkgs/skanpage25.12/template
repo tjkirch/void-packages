@@ -1,7 +1,7 @@
 # Template file for 'skanpage25.12'
 # group=kde-gear
 pkgname=skanpage25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -27,5 +27,5 @@ license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/skanpage"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#skanpage"
 distfiles="${KDE_SITE}/release-service/${version}/src/skanpage-${version}.tar.xz"
-checksum=2133b783bafb2e7d8cae873b648f10bf2d6edd7baa31d34fcc6c4b0d6507a13d
+checksum=8e5b25fc488aea0df9cb39083757ff0f564596da806bce51ff0d1dd566e99fda
 conflicts="skanpage"

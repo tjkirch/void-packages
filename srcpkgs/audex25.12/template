@@ -1,7 +1,7 @@
 # Template file for 'audex25.12'
 # group=kde-gear
 pkgname=audex25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -22,5 +22,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/audex/"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=ecc7a2ebdda77ccb4395f802f6dba668b2baa75ba190d3ace778edcb46de21df
+checksum=1a066640716e19c2ce71514e4a8af27a5408c0d73cac74e6783d9072044a31ce
 conflicts="audex"

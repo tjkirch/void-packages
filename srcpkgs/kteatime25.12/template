@@ -1,7 +1,7 @@
 # Template file for 'kteatime25.12'
 # group=kde-gear
 pkgname=kteatime25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -22,5 +22,5 @@ license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/kteatime/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kteatime"
 distfiles="${KDE_SITE}/release-service/${version}/src/kteatime-${version}.tar.xz"
-checksum=a83e1c8fc7a3f009c2ccdb0a1106b098aeaf9d5b3c2e2658e2ce2f8e6a0c70cd
+checksum=ebb76c45ab29a31034674335abd42682105be9b973d8c548dae1f034e93d808b
 conflicts="kteatime"
