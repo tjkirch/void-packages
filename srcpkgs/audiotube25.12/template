@@ -1,7 +1,7 @@
 # Template file for 'audiotube25.12'
 # group=kde-gear
 pkgname=audiotube25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF"
@@ -18,5 +18,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.0-or-later"
 homepage="https://apps.kde.org/audiotube/"
 distfiles="${KDE_SITE}/release-service/${version}/src/audiotube-${version}.tar.xz"
-checksum=9e77fd4930f796e352dbe2a839dcd8cbb601605cb026497595a4767e7117e318
+checksum=ac07922820627b40445c43650fa399f31bdeac050276d199eb62014726f5db88
 conflicts="audiotube"

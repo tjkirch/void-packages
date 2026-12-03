@@ -1,7 +1,7 @@
 # Template file for 'baloo-widgets25.12'
 # group=kde-gear
 pkgname=baloo-widgets25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DBUILD_WITH_QT6=ON
@@ -24,7 +24,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later, GPL-2.0-or-later"
 homepage="https://invent.kde.org/libraries/baloo-widgets"
 distfiles="${KDE_SITE}/release-service/${version}/src/baloo-widgets-${version}.tar.xz"
-checksum=0b03fc0adfeda46deeb53fb5e22bb9108715ebc1d8f5b19ca4e5c2216332c711
+checksum=bd45a4b9e3a07e7829b314bbae929afecaf59e50800748325461de9a5b831eb6
 conflicts="baloo-widgets"
 replaces="baloo-widgets5>=0"
 

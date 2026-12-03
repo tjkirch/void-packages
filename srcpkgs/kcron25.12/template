@@ -1,7 +1,7 @@
 # Template file for 'kcron25.12'
 # group=kde-gear
 pkgname=kcron25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -17,5 +17,5 @@ license="GPL-2.0-or-later"
 homepage="https://userbase.kde.org/System_Settings/Task_Scheduler"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kcron"
 distfiles="${KDE_SITE}/release-service/${version}/src/kcron-${version}.tar.xz"
-checksum=0b3e9bdaf3a9f2766efb7007dff9bb1278d4753eaa05eca138f24231ac485de2
+checksum=df5f15d7b184d3988a11b80035718561cf2cb6e1a10c78482ab5e87254fdcabc
 conflicts="kcron"

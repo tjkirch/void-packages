@@ -1,7 +1,7 @@
 # Template file for 'kig25.12'
 # group=kde-gear
 pkgname=kig25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -31,5 +31,5 @@ license="GPL-2.0-only"
 homepage="https://www.kde.org/applications/education/kig/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kig"
 distfiles="${KDE_SITE}/release-service/${version}/src/kig-${version}.tar.xz"
-checksum=a181598f6a990c194c58e238b6807cae5491bdc47d35a1764b95d39bbca2d6ee
+checksum=4f30d0410576a1189d790c58886315bd85c909397a6032fffbe8cd07ea7b13d2
 conflicts="kig"

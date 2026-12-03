@@ -1,7 +1,7 @@
 # Template file for 'kmix25.12'
 # group=kde-gear
 pkgname=kmix25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DSYSCONF_INSTALL_DIR=/etc
@@ -23,5 +23,5 @@ license="GPL-2.0-or-later, LGPL-2.0-or-later, GFDL-1.2-only"
 homepage="https://www.kde.org/applications/multimedia/kmix/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kmix"
 distfiles="${KDE_SITE}/release-service/${version}/src/kmix-${version}.tar.xz"
-checksum=e310b9abda691a23767579b35cf468b63dccb7a03ed47cdd63e2ccbb5818fc10
+checksum=340a5dd3afdf4f8812efe00a30025ee08d3615d9d2119bbb4c7de37f5ae5d1a6
 conflicts="kmix"

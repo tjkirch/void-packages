@@ -1,7 +1,7 @@
 # Template file for 'libkmahjongg25.12'
 # group=kde-gear
 pkgname=libkmahjongg25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 hostmakedepends="extra-cmake-modules6.24 gettext kf6-kconfig6.24 kf6-kcoreaddons6.24
@@ -13,7 +13,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://invent.kde.org/games/libkmahjongg"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=ac5feb1f49db0ee47ac9b1e607ac6ec4582316aed761d9f0b4625ebd25bd97ab
+checksum=e06f8ae3005e29325211c77a28b466c16520b40d2951f041451cf07b37dc10d6
 conflicts="libkmahjongg"
 
 libkmahjongg25.12-devel_package() {

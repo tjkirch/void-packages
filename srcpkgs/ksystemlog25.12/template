@@ -1,7 +1,7 @@
 # Template file for 'ksystemlog25.12'
 # group=kde-gear
 pkgname=ksystemlog25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -21,5 +21,5 @@ license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/system/ksystemlog/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#ksystemlog"
 distfiles="${KDE_SITE}/release-service/${version}/src/ksystemlog-${version}.tar.xz"
-checksum=70d7ae368b1522dcaced130dd3fa49e552a794c80c819c92700cb0776ab5d385
+checksum=9cb91224f626ab6e32c3f870d38f4c074ff64d17c7877b18f4b53de5510d6fe7
 conflicts="ksystemlog"

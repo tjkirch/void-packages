@@ -1,7 +1,7 @@
 # Template file for 'kontact25.12'
 # group=kde-gear
 pkgname=kontact25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -18,7 +18,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/office/org.kde.kontact"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=4124c873d26a9047332aeeac8002a5619a1455f19280538f191efbf6edeef604
+checksum=1b14a736737178984f0d6a45c2460a831c74ce59fbc2ae3118a95873018c5eb8
 conflicts="kontact"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

@@ -1,7 +1,7 @@
 # Template file for 'kmailtransport25.12'
 # group=kde-gear
 pkgname=kmailtransport25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -17,7 +17,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/kmailtransport-${version}.tar.xz"
-checksum=f0c03316437f81f15a17ef31fe82884d816d2bace134a0aa45dc8bb0741eb501
+checksum=67ffd3bf8dabbefd558dcfb9d50544e9301053465974df7e3f3165a3039e2752
 conflicts="kmailtransport"
 
 do_check() {

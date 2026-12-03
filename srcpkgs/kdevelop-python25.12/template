@@ -1,7 +1,7 @@
 # Template file for 'kdevelop-python25.12'
 # group=kde-gear
 pkgname=kdevelop-python25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF"
@@ -17,7 +17,7 @@ license="LGPL-2.0-or-later, GPL-2.0-or-later"
 homepage="https://www.kdevelop.org/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kdev-python"
 distfiles="${KDE_SITE}/release-service/${version}/src/kdev-python-${version}.tar.xz"
-checksum=12b71fff7d3b0d780c7f444e236e8736f67ed2b00668a7b33d472aad759e984f
+checksum=5c376c5d206a95824818471ace22a46000047cf06d14a605bee73d3dad3bee9d
 conflicts="kdevelop-python"
 python_version=3
 

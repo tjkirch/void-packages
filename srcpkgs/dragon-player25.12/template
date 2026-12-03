@@ -1,7 +1,7 @@
 # Template file for 'dragon-player25.12'
 # group=kde-gear
 pkgname=dragon-player25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/multimedia/org.kde.dragonplayer"
 distfiles="${KDE_SITE}/release-service/${version}/src/dragon-${version}.tar.xz"
-checksum=3af4f7ef4b848ab6ee9a4169721c6c59d6cf19acd876619d647001a86d7ae4ce
+checksum=97a7ed7db709a66ab2b7a72acd2b0253b52637375cb22649d91561a5643882ed
 conflicts="dragon-player"

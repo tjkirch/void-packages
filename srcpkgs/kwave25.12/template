@@ -1,7 +1,7 @@
 # Template file for 'kwave25.12'
 # group=kde-gear
 pkgname=kwave25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
@@ -27,5 +27,5 @@ license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/kwave"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kwave"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=d58fe7dceaceaa18206816558f6b640667073966f237fba14abd177bbdcd9dcd
+checksum=e915ea0dd0238b1c117f33f08a459212fa626afd80df803d70372d06ac22edc1
 conflicts="kwave"

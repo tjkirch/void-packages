@@ -1,7 +1,7 @@
 # Template file for 'kmail-account-wizard25.12'
 # group=kde-gear
 pkgname=kmail-account-wizard25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -17,5 +17,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/kmail-account-wizard-${version}.tar.xz"
-checksum=0a41268e6b153700c4c815da1baa40637efa61943f4e387f66cf5599d8e8d502
+checksum=c3c289bbeafedb4b44fc1c6912b99627893a9a18dacef9e4f94f81549ba86036
 conflicts="kmail-account-wizard"

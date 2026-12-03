@@ -1,7 +1,7 @@
 # Template file for 'mailcommon25.12'
 # group=kde-gear
 pkgname=mailcommon25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -20,7 +20,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/mailcommon-${version}.tar.xz"
-checksum=8ac657f8050b968b592e5ec24c7123a9f33bc2703c3c461c4a87531b5f15da59
+checksum=9b7e60d5b273026006c9a27a21341fe2221583a8ed73029cba264303b045f663
 conflicts="mailcommon"
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then

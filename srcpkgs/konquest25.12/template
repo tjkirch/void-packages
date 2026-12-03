@@ -1,7 +1,7 @@
 # Template file for 'konquest25.12'
 # group=kde-gear
 pkgname=konquest25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/en/games/org.kde.konquest"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#konquest"
 distfiles="${KDE_SITE}/release-service/${version}/src/konquest-${version}.tar.xz"
-checksum=93a91e75b93af3d528ded66327cbba137db7150b0b71cfbbc455bc59962975b7
+checksum=d8be8d735ff5d0dc9d44066e7f6130f0542702d484d87ada1234d530426e37a3
 conflicts="konquest"

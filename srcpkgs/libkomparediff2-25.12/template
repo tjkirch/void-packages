@@ -1,7 +1,7 @@
 # Template file for 'libkomparediff2-25.12'
 # group=kde-gear
 pkgname=libkomparediff2-25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 hostmakedepends="extra-cmake-modules6.24 gettext qt6-tools qt6-base
@@ -18,7 +18,7 @@ license="GPL-2.0-or-later, LGPL-2.0-or-later"
 homepage="https://www.kde.org/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#libkomparediff2"
 distfiles="${KDE_SITE}/release-service/${version}/src/libkomparediff2-${version}.tar.xz"
-checksum=b864e90f77c8bae73d3191b4a55e1a40441184c2251c68a664f89000d62472ac
+checksum=be6571ef1ac8604c7b52d12ea97f6467d583d5be8b78610e41ce4d87731344f2
 conflicts="libkomparediff2"
 
 libkomparediff2-25.12-devel_package() {

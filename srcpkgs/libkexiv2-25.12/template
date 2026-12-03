@@ -1,7 +1,7 @@
 # Template file for 'libkexiv2-25.12'
 # group=kde-gear
 pkgname=libkexiv2-25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DQT_MAJOR_VERSION=6"
@@ -12,7 +12,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://invent.kde.org/graphics/libkexiv2"
 distfiles="${KDE_SITE}/release-service/${version}/src/libkexiv2-${version}.tar.xz"
-checksum=8ed6de46cdd084a834dd0f2049d6490977a8eedc50a2e59f715fb1cecf6653ec
+checksum=94458421c1965ff4df39ee06d3305b6abedd1636ec5e951fbe87517118bd22d6
 conflicts="libkexiv2"
 
 libkexiv2-25.12-devel_package() {

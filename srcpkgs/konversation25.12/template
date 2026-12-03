@@ -1,7 +1,7 @@
 # Template file for 'konversation25.12'
 # group=kde-gear
 pkgname=konversation25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -23,6 +23,6 @@ license="GPL-2.0-or-later"
 homepage="https://konversation.kde.org"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#konversation"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=b859bcf527fec1d4fbb29a0ba4d1e18430cef58871994617881895e7867fb6f7
+checksum=01b1f7854922258af2190534bdf347700c541c2cfb0db3a6e32dd2211625ac2a
 conflicts="konversation"
 python_version=3

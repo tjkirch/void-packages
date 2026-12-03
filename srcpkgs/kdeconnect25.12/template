@@ -1,7 +1,7 @@
 # Template file for 'kdeconnect25.12'
 # group=kde-gear
 pkgname=kdeconnect25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DWaylandScanner_EXECUTABLE=/usr/bin/wayland-scanner
@@ -28,6 +28,6 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://kdeconnect.kde.org"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-kde-${version}.tar.xz"
-checksum=a242c968b7f83af21e02113ce5728b9fca98258b6e8f6e7a33d5d6c3cc9e69bb
+checksum=74fe20604c3b4e2aa404244bde1bf26b0c877a542572cc39fdd7c708c007f224
 conflicts="kdeconnect"
 python_version=3

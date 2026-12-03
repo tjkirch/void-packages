@@ -1,7 +1,7 @@
 # Template file for 'libkdepim25.12'
 # group=kde-gear
 pkgname=libkdepim25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -15,7 +15,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/libkdepim-${version}.tar.xz"
-checksum=5b2ffc63f30ffdf513061b634db3df6019ab4aad56b1c11f50dadec081b8cf43
+checksum=7bad30d4e3a8b4bdef597d1e649ed0d86b687c92793bd95acc51601afa9968df
 conflicts="libkdepim"
 
 if [ "$CROSS_BUILD" ]; then

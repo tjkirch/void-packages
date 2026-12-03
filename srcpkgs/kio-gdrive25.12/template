@@ -1,7 +1,7 @@
 # Template file for 'kio-gdrive25.12'
 # group=kde-gear
 pkgname=kio-gdrive25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ license="GPL-2.0-or-later"
 homepage="https://community.kde.org/KIO_GDrive"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kio-gdrive"
 distfiles="${KDE_SITE}/release-service/${version}/src/kio-gdrive-${version}.tar.xz"
-checksum=d1035fa5abc0e9c46efce592863c147c86c3c41bdbbef02f38f5b801b37895d2
+checksum=0e113edd3633baca42df0b1b72cc2d85bba44f79deb2c8de06a11a927fc6516e
 conflicts="kio-gdrive"

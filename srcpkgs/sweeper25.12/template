@@ -1,7 +1,7 @@
 # Template file for 'sweeper25.12'
 # group=kde-gear
 pkgname=sweeper25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ license="LGPL-2.0-or-later"
 homepage="https://apps.kde.org/sweeper"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#sweeper"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=18ad9dba43cb524458ad1f38097212fdaf5d01e3d5d71931b341026a48d3dcd0
+checksum=8eaf714ff209976e5b5dd87a76d4adf41c906df4c9744cfdc917aa6065f3dd71
 conflicts="sweeper"

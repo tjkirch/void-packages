@@ -1,7 +1,7 @@
 # Template file for 'picmi25.12'
 # group=kde-gear
 pkgname=picmi25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 hostmakedepends="extra-cmake-modules6.24 gettext kf6-kconfig6.24 kf6-kcoreaddons6.24
@@ -13,5 +13,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://apps.kde.org/picmi"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname%25.12}-${version}.tar.xz"
-checksum=0ade2dc87a68fd091c550b0e971f02c1642d4f702819e3302d2ae6aab9c6b7b5
+checksum=985307ccfd3983f2bbd2d45e2402e5d18822e40b2f99e1781c5e2d4a9ddc30df
 conflicts="picmi"

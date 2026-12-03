@@ -1,7 +1,7 @@
 # Template file for 'kdegraphics-thumbnailers25.12'
 # group=kde-gear
 pkgname=kdegraphics-thumbnailers25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DQT_MAJOR_VERSION=6 -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
@@ -15,5 +15,5 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later"
 homepage="https://invent.kde.org/graphics/kdegraphics-thumbnailers"
 distfiles="${KDE_SITE}/release-service/${version}/src/kdegraphics-thumbnailers-${version}.tar.xz"
-checksum=05eb9e268c161d25c6899f1affdb99acaf8ec506a11083fea807e335a5de18f9
+checksum=56ecbff97870f1dd8fba7b5f0258e43716fe51b19865893063f9af9757cca8a7
 conflicts="kdegraphics-thumbnailers"

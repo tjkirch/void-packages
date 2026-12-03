@@ -1,7 +1,7 @@
 # Template file for 'akonadi-search25.12'
 # group=kde-gear
 pkgname=akonadi-search25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 build_helper="rust"
@@ -19,7 +19,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/akonadi-search-${version}.tar.xz"
-checksum=75eca6c38ab9db5882a6a72af0f2fe0f96d94864198b4a4cf89d774807121d09
+checksum=fbe0aeec2c927ee1f50937a447a4f46680e1ad62bf4ba47745fd834226e4e30b
 conflicts="akonadi-search"
 
 do_check() {

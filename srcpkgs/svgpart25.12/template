@@ -1,7 +1,7 @@
 # Template file for 'svgpart25.12'
 # group=kde-gear
 pkgname=svgpart25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -21,5 +21,5 @@ license="GPL-2.0-or-later"
 homepage="https://invent.kde.org/graphics/svgpart"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#svgpart"
 distfiles="${KDE_SITE}/release-service/${version}/src/svgpart-${version}.tar.xz"
-checksum=09df6252c0335278b95b341d60a7e9f09ebc9ac613103c2f497e7fba9ae94718
+checksum=15d1e1c784f7bf106ceec37ca7f24c2c7956219774fe8b19eab8d26262eefbbb
 conflicts="svgpart"

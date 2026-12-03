@@ -1,7 +1,7 @@
 # Template file for 'libkcddb6-25.12'
 # group=kde-gear
 pkgname=libkcddb6-25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DQT_MAJOR_VERSION=6
@@ -16,7 +16,7 @@ license="GPL-2.0-or-later, LGPL-2.0-or-later, BSD-3-Clause, GFDL-1.2-only"
 homepage="https://projects.kde.org/projects/kde/kdemultimedia/libkcddb"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#libkcddb"
 distfiles="${KDE_SITE}/release-service/${version}/src/libkcddb-${version}.tar.xz"
-checksum=e448606348517300496ad86344bd7dde5d6a67f12a247e8c3cbaa7e61a67ce73
+checksum=d9cf0750a5ccc937ef760b41c75f89b581272cb8d594874633b4ba4344083e17
 conflicts="libkcddb6"
 
 do_check() {

@@ -1,7 +1,7 @@
 # Template file for 'kldap25.12'
 # group=kde-gear
 pkgname=kldap25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -14,7 +14,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/kldap-${version}.tar.xz"
-checksum=496cabade483caaea19f77cfa63047c3c0a2ee4dfc9bfe2e810dcffcc08af155
+checksum=53959b831dea4fce5d7fb8758bddf0450b591ce7e9bd01d0a5116f44e586d4ec
 conflicts="kldap"
 
 kldap25.12-devel_package() {

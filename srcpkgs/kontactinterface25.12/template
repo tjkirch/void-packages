@@ -1,7 +1,7 @@
 # Template file for 'kontactinterface25.12'
 # group=kde-gear
 pkgname=kontactinterface25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -16,7 +16,7 @@ maintainer="Tom <void@halffull.org>"
 license="LGPL-2.1-or-later"
 homepage="https://kontact.kde.org/"
 distfiles="${KDE_SITE}/release-service/${version}/src/kontactinterface-${version}.tar.xz"
-checksum=5e39b97021293811346a659926bbe8830d40fe8349d5cb7f9e8b63a180d78790
+checksum=0159f47a76af63c483e640a981aedfbc15841b658c63532903adbbaeada2fbcf
 conflicts="kontactinterface"
 
 kontactinterface25.12-devel_package() {

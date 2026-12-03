@@ -1,7 +1,7 @@
 # Template file for 'kimap25.12'
 # group=kde-gear
 pkgname=kimap25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -17,7 +17,7 @@ maintainer="Tom <void@halffull.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://community.kde.org/KDE_PIM"
 distfiles="${KDE_SITE}/release-service/${version}/src/kimap-${version}.tar.xz"
-checksum=96303168f2bf97905e68bfbc93f7efba9a93a9331eca53294557d3ef3f56678a
+checksum=d318c07701e279d05fd979ddd0b57e5dcf3e999f3bebfcdcb2b8af860e07b366
 conflicts="kimap"
 
 do_check() {

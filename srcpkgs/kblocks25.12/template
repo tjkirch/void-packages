@@ -1,7 +1,7 @@
 # Template file for 'kblocks25.12'
 # group=kde-gear
 pkgname=kblocks25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -20,5 +20,5 @@ license="GPL-2.0-or-later"
 homepage="https://kde.org/applications/games/org.kde.kblocks"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kblocks"
 distfiles="${KDE_SITE}/release-service/${version}/src/kblocks-${version}.tar.xz"
-checksum=23ffac3c3bfcd8064df9e2487cca03af685cd42ec6b8403d26ba8baeb14f6a47
+checksum=c341a8577a79aa74bbf20cdb7b158d0fd6edfca57e9a8d6be6fc188398e89783
 conflicts="kblocks"

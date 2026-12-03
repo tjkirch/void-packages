@@ -1,7 +1,7 @@
 # Template file for 'kturtle25.12'
 # group=kde-gear
 pkgname=kturtle25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -19,5 +19,5 @@ license="GPL-2.0-or-later, GFDL-1.2-only"
 homepage="https://www.kde.org/applications/education/kturtle/"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#kturtle"
 distfiles="${KDE_SITE}/release-service/${version}/src/kturtle-${version}.tar.xz"
-checksum=7520152856ad0b8dac7d2212dc8bbb4d4fdc281205d9c0cc0de27d36de6e36dc
+checksum=a60021232f3d8a7feb67e2f375ad6a0ef7d6c007c61cfec632d73ebd09e7dccd
 conflicts="kturtle"

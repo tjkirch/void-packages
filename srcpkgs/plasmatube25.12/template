@@ -1,7 +1,7 @@
 # Template file for 'plasmatube25.12'
 # group=kde-gear
 pkgname=plasmatube25.12
-version=25.12.3
+version=25.12.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -20,5 +20,5 @@ license="GPL-2.0-or-later, LGPL-2.0-or-later"
 homepage="https://apps.kde.org/plasmatube"
 changelog="https://kde.org/announcements/changelogs/gear/${version}/#plasmatube"
 distfiles="${KDE_SITE}/release-service/${version}/src/plasmatube-${version}.tar.xz"
-checksum=c5fe282148181865daa5423ee7595194b1cbfa0168ec722fdcac9ebb67cc52a4
+checksum=0cddc3d8408bb2523c08f67fb6898e5c9c56f99ea7d895d5d668a7d5cdb54676
 conflicts="plasmatube"
